@@ -1,29 +1,42 @@
+# Best TOML
+
+Lightweight TOML syntax highlighting for Visual Studio Code — for `pyproject.toml`, `Cargo.toml`, `uv`, `Poetry`, `Ruff` and any other TOML configuration.
+
+No language server, no dependencies: just a grammar and sensible editor defaults.
+
+## Features
+
+- Highlighting for:
+  - Tables (`[table]`) and arrays of tables (`[[table]]`)
+  - Keys: bare, dotted (`a.b`) and quoted (`"__init__.py"`)
+  - Strings: basic, literal and multi-line (`"""…"""`, `'''…'''`)
+  - Numbers: integers, floats, hex, octal, binary, `inf`, `nan`
+  - Booleans
+  - Dates and times: offset/local date-times, local dates and local times
+  - Comments (`#`), including trailing comments
+- Comment toggling with `Ctrl+/`
+- Auto-closing brackets and quotes
+
+Not (yet) covered: highlighting of keys inside inline tables (`{ x = 1 }`) and validation — this extension only colors, it does not check your TOML.
+
 ## Installation
 
-### Install from the Visual Studio Marketplace
+Install **Best TOML** from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=rherre86.best-toml), or in VS Code:
 
-Best TOML is available on the official VS Code Marketplace:
+1. Press `Ctrl+Shift+X` to open the Extensions panel
+2. Search for **Best TOML** and click **Install**
 
-👉 https://marketplace.visualstudio.com/items?itemName=rherre86.best-toml
+To install manually, download the `.vsix` from the [GitHub releases](https://github.com/rherre86/best-toml/releases) and choose **Install from VSIX…** in the `⋯` menu of the Extensions panel.
 
-To install:
+## Development
 
-1. Open **VS Code**
-2. Press `Ctrl+Shift+X` to open the Extensions panel
-3. Search for **“Best TOML”**
-4. Click **Install**
-5. Open any `.toml` file to activate highlighting
+```sh
+npm install
+npm test        # grammar snapshot test against tests/sample.toml
+```
 
-### Manual installation (optional)
+After an intended grammar change, update the snapshot with `npx vscode-tmgrammar-snap -u "tests/*.toml"` and review the diff.
 
-You can also install the extension manually via `.vsix`:
+## License
 
-1. Download the latest release from GitHub:  
-   https://github.com/rherre86/best-toml/releases
-
-2. In VS Code:  
-   - Open the **Extensions** panel  
-   - Click the `⋯` menu  
-   - Select **Install from VSIX…**
-
-3. Choose the downloaded `.vsix` file
+[MIT](LICENSE)

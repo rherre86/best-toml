@@ -1,0 +1,207 @@
+># Regression cases for syntaxes/toml.tmLanguage.json
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ source.toml comment.line.number-sign.toml
+>title = "Best TOML" # trailing comment
+#^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#     ^ source.toml meta.key-value.toml
+#      ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#       ^ source.toml
+#        ^^^^^^^^^^^ source.toml string.quoted.double.toml
+#                   ^ source.toml
+#                    ^^^^^^^^^^^^^^^^^^ source.toml comment.line.number-sign.toml
+>version = 1
+#^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#       ^ source.toml meta.key-value.toml
+#        ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#         ^ source.toml
+#          ^ source.toml constant.numeric.toml
+>negative = -5
+#^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#        ^ source.toml meta.key-value.toml
+#         ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#          ^ source.toml
+#           ^^ source.toml constant.numeric.toml
+>hex = 0xDEAD_BEEF
+#^^^ source.toml meta.key-value.toml variable.other.key.toml
+#   ^ source.toml meta.key-value.toml
+#    ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#     ^ source.toml
+#      ^^^^^^^^^^^ source.toml constant.numeric.toml
+>float = 6.626e-34
+#^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#     ^ source.toml meta.key-value.toml
+#      ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#       ^ source.toml
+#        ^^^^^^^^^ source.toml constant.numeric.toml
+>infinity = +inf
+#^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#        ^ source.toml meta.key-value.toml
+#         ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#          ^ source.toml
+#           ^^^^ source.toml constant.numeric.toml
+>not_a_number = nan
+#^^^^^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#            ^ source.toml meta.key-value.toml
+#             ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#              ^ source.toml
+#               ^^^ source.toml constant.numeric.toml
+>enabled = true
+#^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#       ^ source.toml meta.key-value.toml
+#        ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#         ^ source.toml
+#          ^^^^ source.toml constant.language.boolean.toml
+>disabled = false
+#^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#        ^ source.toml meta.key-value.toml
+#         ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#          ^ source.toml
+#           ^^^^^ source.toml constant.language.boolean.toml
+>created = 1979-05-27T07:32:00Z
+#^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#       ^ source.toml meta.key-value.toml
+#        ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#         ^ source.toml
+#          ^^^^^^^^^^^^^^^^^^^^ source.toml constant.language.datetime.toml
+>created_local = 1979-05-27 07:32:00.999
+#^^^^^^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#             ^ source.toml meta.key-value.toml
+#              ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#               ^ source.toml
+#                ^^^^^^^^^^^^^^^^^^^^^^^ source.toml constant.language.datetime.toml
+>day = 1979-05-27
+#^^^ source.toml meta.key-value.toml variable.other.key.toml
+#   ^ source.toml meta.key-value.toml
+#    ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#     ^ source.toml
+#      ^^^^^^^^^^ source.toml constant.language.datetime.toml
+>time = 07:32:00
+#^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#    ^ source.toml meta.key-value.toml
+#     ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#      ^ source.toml
+#       ^^^^^^^^ source.toml constant.language.datetime.toml
+>path = 'C:\Users\'
+#^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#    ^ source.toml meta.key-value.toml
+#     ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#      ^ source.toml
+#       ^^^^^^^^^^^ source.toml string.quoted.single.toml
+>escaped = "say \"hi\""
+#^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#       ^ source.toml meta.key-value.toml
+#        ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#         ^ source.toml
+#          ^^^^^^^^^^^^ source.toml string.quoted.double.toml
+>dotted.key = 1
+#^^^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#          ^ source.toml meta.key-value.toml
+#           ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#            ^ source.toml
+#             ^ source.toml constant.numeric.toml
+>site."google.com" = true
+#^^^^^^^^^^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#                 ^ source.toml meta.key-value.toml
+#                  ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#                   ^ source.toml
+#                    ^^^^ source.toml constant.language.boolean.toml
+>
+>[tool.ruff]
+#^ source.toml entity.name.section.table.toml punctuation.definition.table.toml
+# ^^^^^^^^^ source.toml entity.name.section.table.toml entity.name.table.toml
+#          ^ source.toml entity.name.section.table.toml punctuation.definition.table.toml
+>line-length = 100
+#^^^^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#           ^ source.toml meta.key-value.toml
+#            ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#             ^ source.toml
+#              ^^^ source.toml constant.numeric.toml
+>
+>[tool.ruff.lint.per-file-ignores]
+#^ source.toml entity.name.section.table.toml punctuation.definition.table.toml
+# ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ source.toml entity.name.section.table.toml entity.name.table.toml
+#                                ^ source.toml entity.name.section.table.toml punctuation.definition.table.toml
+>"__init__.py" = ["F401"]
+#^^^^^^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#             ^ source.toml meta.key-value.toml
+#              ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#               ^^ source.toml
+#                 ^^^^^^ source.toml string.quoted.double.toml
+#                       ^^ source.toml
+>
+>[[products]]
+#^^ source.toml entity.name.section.table.toml punctuation.definition.table.toml
+#  ^^^^^^^^ source.toml entity.name.section.table.toml entity.name.table.toml
+#          ^^ source.toml entity.name.section.table.toml punctuation.definition.table.toml
+>name = "Hammer"
+#^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#    ^ source.toml meta.key-value.toml
+#     ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#      ^ source.toml
+#       ^^^^^^^^ source.toml string.quoted.double.toml
+>point = { x = 1, y = 2 }
+#^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#     ^ source.toml meta.key-value.toml
+#      ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#       ^^^^^^^ source.toml
+#              ^ source.toml constant.numeric.toml
+#               ^^^^^^ source.toml
+#                     ^ source.toml constant.numeric.toml
+#                      ^^^ source.toml
+>
+>[data]
+#^ source.toml entity.name.section.table.toml punctuation.definition.table.toml
+# ^^^^ source.toml entity.name.section.table.toml entity.name.table.toml
+#     ^ source.toml entity.name.section.table.toml punctuation.definition.table.toml
+>matrix = [
+#^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#      ^ source.toml meta.key-value.toml
+#       ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#        ^^^ source.toml
+>  [1, 2],
+#^^^ source.toml
+#   ^ source.toml constant.numeric.toml
+#    ^^ source.toml
+#      ^ source.toml constant.numeric.toml
+#       ^^^ source.toml
+>  [
+#^^^^ source.toml
+>    3, 4
+#^^^^ source.toml
+#    ^ source.toml constant.numeric.toml
+#     ^^ source.toml
+#       ^ source.toml constant.numeric.toml
+>  ],
+#^^^^^ source.toml
+>]
+#^^ source.toml
+>description = """
+#^^^^^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#           ^ source.toml meta.key-value.toml
+#            ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#             ^ source.toml
+#              ^^^ source.toml string.quoted.triple.double.toml
+>It's a # not a comment
+#^^^^^^^^^^^^^^^^^^^^^^^ source.toml string.quoted.triple.double.toml
+>Escaped \""" quote
+#^^^^^^^^ source.toml string.quoted.triple.double.toml
+#        ^^ source.toml string.quoted.triple.double.toml constant.character.escape.toml
+#          ^^^^^^^^^ source.toml string.quoted.triple.double.toml
+>"""
+#^^^ source.toml string.quoted.triple.double.toml
+>literal = '''
+#^^^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#       ^ source.toml meta.key-value.toml
+#        ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#         ^ source.toml
+#          ^^^ source.toml string.quoted.triple.single.toml
+>C:\path # not a comment
+#^^^^^^^^^^^^^^^^^^^^^^^^ source.toml string.quoted.triple.single.toml
+>'''
+#^^^ source.toml string.quoted.triple.single.toml
+>after = "still highlighted"
+#^^^^^ source.toml meta.key-value.toml variable.other.key.toml
+#     ^ source.toml meta.key-value.toml
+#      ^ source.toml meta.key-value.toml keyword.operator.assignment.toml
+#       ^ source.toml
+#        ^^^^^^^^^^^^^^^^^^^ source.toml string.quoted.double.toml
+>

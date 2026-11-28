@@ -1,0 +1,44 @@
+# Regression cases for syntaxes/toml.tmLanguage.json
+title = "Best TOML" # trailing comment
+version = 1
+negative = -5
+hex = 0xDEAD_BEEF
+float = 6.626e-34
+infinity = +inf
+not_a_number = nan
+enabled = true
+disabled = false
+created = 1979-05-27T07:32:00Z
+created_local = 1979-05-27 07:32:00.999
+day = 1979-05-27
+time = 07:32:00
+path = 'C:\Users\'
+escaped = "say \"hi\""
+dotted.key = 1
+site."google.com" = true
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
+
+[[products]]
+name = "Hammer"
+point = { x = 1, y = 2 }
+
+[data]
+matrix = [
+  [1, 2],
+  [
+    3, 4
+  ],
+]
+description = """
+It's a # not a comment
+Escaped \""" quote
+"""
+literal = '''
+C:\path # not a comment
+'''
+after = "still highlighted"
